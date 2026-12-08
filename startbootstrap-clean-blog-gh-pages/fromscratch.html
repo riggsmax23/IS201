@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Max Riggs' LeBron James fan page: signature plays, career highlights, and an interactive look at his scoring.">
+    <title>Long Live the King | LeBron James Fan Page</title>
+    <link rel="stylesheet" href="css/fromscratch.css">
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="page-header" id="top">
+        <div class="header-inner">
+            <a class="wordmark" href="#top">
+                <svg class="crown" viewBox="0 0 40 32" aria-hidden="true" focusable="false"><path d="M4 8 12 15 20 3 28 15 36 8 32 25H8Z"/><path d="M9 30H31"/></svg>
+                KING JAMES<span> / </span>BY MAX RIGGS
+            </a>
+            <nav aria-label="Main navigation">
+                <a href="#the-game">Why LeBron</a>
+                <a href="#highlights">Highlights</a>
+                <a href="#the-numbers">The numbers</a>
+                <a href="Webapp.html">Play the shooting game</a>
+                <a class="home-link" href="index.html">Back to home &nearr;</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <section class="hero" aria-labelledby="page-title">
+            <div class="hero-inner">
+                <div class="hero-copy">
+                    <p class="eyebrow">The King &bull; The game &bull; The legacy</p>
+                    <h1 id="page-title">LeBron<br><span>James.</span></h1>
+                    <p class="hero-motto">Long live the King.</p>
+                    <div class="hero-bottom">
+                        <p>The passes. The dunks. The chase-down blocks.<br>Whatever jersey he wears, LeBron is my GOAT.</p>
+                        <a class="button" href="#the-game">Why I'm a fan <span aria-hidden="true">&darr;</span></a>
+                    </div>
+                </div>
+                <figure class="feature-photo">
+                    <div class="portrait-frame">
+                        <img src="assets/img/LEBRAWNNN.jpeg" alt="LeBron James viewed from behind, wearing his number 23 Lakers jersey." width="858" height="357" fetchpriority="high">
+                        <span class="portrait-label" aria-hidden="true">KING<br>JAMES</span>
+                    </div>
+                    <figcaption><span>01 / THE PLAYER</span><span>Photo: SLAM</span></figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <div class="page-content">
+            <div class="fan-strip" aria-label="Page theme">
+                <span>One player.</span><span>Every jersey.</span><span>A lifelong fan.</span>
+            </div>
+
+            <section class="story-section" id="the-game" aria-labelledby="game-title">
+                <div class="section-intro">
+                    <p class="eyebrow">Why LeBron</p>
+                    <h2 id="game-title">My favorite player.<br>Every era.</h2>
+                    <p>LeBron is the reason I love watching basketball. One possession, he's powering his way to the rim. The next, he's finding a teammate with a pass I didn't even see coming. I could watch his highlights all day.</p>
+                    <p>I'm here for his whole story: Cleveland, Miami, Los Angeles, and every chapter after. These are the parts of his game that keep me coming back.</p>
+                </div>
+                <div class="favorites-card">
+                    <h3>Three reasons LeBron is my GOAT</h3>
+                    <!-- An unordered list nested inside each ordered-list item. -->
+                    <ol class="watchlist">
+                        <li><strong>His court vision</strong>
+                            <ul>
+                                <li>Cross-court passes that find an open shooter</li>
+                                <li>No-look assists that make the defense turn around</li>
+                            </ul>
+                        </li>
+                        <li><strong>His signature plays</strong>
+                            <ul>
+                                <li>Chase-down blocks that turn a sure basket into a stop</li>
+                                <li>Powerful drives and fast-break dunks</li>
+                            </ul>
+                        </li>
+                        <li><strong>His complete game</strong>
+                            <ul>
+                                <li>Scoring, rebounding, and setting up his teammates</li>
+                                <li>Knowing when to take the shot and when to make the pass</li>
+                            </ul>
+                        </li>
+                    </ol>
+                </div>
+            </section>
+
+            <section class="media-section" id="highlights" aria-labelledby="highlights-title">
+                <div class="section-heading">
+                    <div>
+                        <p class="eyebrow">02 / The highlight reel</p>
+                        <h2 id="highlights-title">King James in motion.</h2>
+                    </div>
+                    <p>A career-spanning collection of LeBron's top 35 plays, from the NBA's YouTube channel.</p>
+                </div>
+                <div class="video-frame">
+                    <iframe src="https://www.youtube.com/embed/b117a8_jALE" title="LeBron James' Top 35 Plays — NBA Career Highlights" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                </div>
+                <p class="source-note">Video by the NBA. <a href="https://www.youtube.com/watch?v=b117a8_jALE" target="_blank" rel="noopener noreferrer">Watch on YouTube &nearr;</a></p>
+            </section>
+
+            <section class="data-section" id="the-numbers" aria-labelledby="numbers-title">
+                <div class="section-heading">
+                    <div>
+                        <p class="eyebrow">03 / Beyond the eye test</p>
+                        <h2 id="numbers-title">LeBron, by the numbers.</h2>
+                    </div>
+                    <p>Explore LeBron's scoring by opponent, individual game, and arena in this interactive Tableau dashboard. Hover over the marks to see the details behind his performances.</p>
+                </div>
+                <!-- A live Tableau view, rather than a static screenshot. -->
+                <div class="tableau-frame">
+                    <iframe src="https://public.tableau.com/views/LebronJamesCareerStats_16615631128000/Dashboard1?:showVizHome=no&amp;:embed=true&amp;:toolbar=yes&amp;:tabs=no" title="Interactive LeBron James career stats dashboard by Chase Carlson on Tableau Public" loading="lazy" allowfullscreen></iframe>
+                </div>
+                <p class="source-note">Dashboard by <a href="https://chasecarlson.me/" target="_blank" rel="noopener noreferrer">Chase Carlson</a>. Historical data as published by the author; this is not a live season tracker. <a href="https://public.tableau.com/views/LebronJamesCareerStats_16615631128000/Dashboard1?:showVizHome=no" target="_blank" rel="noopener noreferrer">Open on Tableau Public &nearr;</a></p>
+            </section>
+
+            <aside class="closing-note" aria-label="Fan motto">
+                <p>If LeBron has one fan left,<br><span>it's me.</span></p>
+                <a href="#top">Back to top &uarr;</a>
+            </aside>
+            <aside class="closing-note" aria-label="Basketball shooting game">
+                <p>Your turn.<br><span>Find your King James moment.</span></p>
+                <a href="Webapp.html">Play the shooting game &rarr;</a>
+            </aside>
+        </div>
+    </main>
+
+    <footer class="page-footer">
+        <p>Max Riggs <span>/</span> LeBron Fan Club</p>
+        <nav aria-label="Professional pages">
+            <a href="index.html">Home</a>
+            <a href="about.html">About me</a>
+        </nav>
+    </footer>
+</body>
+</html>
